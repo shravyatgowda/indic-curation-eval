@@ -1,0 +1,19 @@
+{
+  "input_rows": 21,
+  "too_short": 1,
+  "exact_duplicates": 3,
+  "near_duplicates": 1,
+  "train_rows": 11,
+  "eval_rows": 5,
+  "scripts": {
+    "kannada+latin": 6,
+    "devanagari+latin": 6,
+    "latin": 2,
+    "kannada": 1,
+    "devanagari": 1
+  },
+  "sha256": {
+    "train": "f890f9b65ebb7295077ab6977714db21533e218dcc203f17698e94d534650214",
+    "eval": "7583e710f66ba161967c5d94996de03daffa5afef0ae8f166a7e78adcd6cfffd"
+  }
+}
